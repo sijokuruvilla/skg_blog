@@ -1,16 +1,17 @@
 ---
 layout: page
+title: Now
 permalink: /now
 ---
 
 ## Now
 
-I am primarily engaged with building out the non profit, Rethink. Most of my time and mindshare goes into that. 
+I work as an operator-advisor to a small number of companies. I keep it to a few at a time.
 
-I also undertake independent consulting engagements. Usually have a max of two at a time. 
+Much of my own time goes into building a personal operating system with AI: tools that run the routine parts of my work and life, so my attention goes to what matters. I write about what I learn from it on [notes](https://notes.sijokuruvilla.in/).
 
-I have been offering a course at a nearby business school as guest faculty. Doing it for the fun of it than anything else. 
+I'm writing more, and capturing more of my thinking as I go.
 
-Aside of all that, I end up spending an inordinate amount of time playing board games and helping others discover the joy of board games.
+Outside of work, it's basketball and badminton.
 
-Last updated: 20 Feb, 2019
+Last updated: 1 Dec, 2026
