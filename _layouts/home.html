@@ -1,37 +1,35 @@
 ---
 layout: default
 ---
-{%- assign n = site.data.notes -%}
-<section class="hero">
+
+<div class="home">
+  {%- if page.title -%}
+    <h1 class="page-heading">{{ page.title }}</h1>
+  {%- endif -%}
+
   {{ content }}
-</section>
 
-<div class="stats">
-  <div class="stat"><b>{{ n.count }}</b><span>Pieces</span></div>
-  <div class="stat"><b>{{ n.words | divided_by: 1000 }}k</b><span>Words</span></div>
-  <div class="stat"><b>{{ n.sections.size }}</b><span>Themes</span></div>
+  {%- if site.posts.size > 0 -%}
+    <h2 class="post-list-heading">{{ page.list_title | default: "Posts" }}</h2>
+    <ul class="post-list">
+      {%- for post in site.posts -%}
+      <li>
+        {%- assign date_format = site.minima.date_format | default: "%b %-d, %Y" -%}
+        <span class="post-meta">{{ post.date | date: date_format }}</span>
+        <h3>
+          <a class="post-link" href="{{ post.url | relative_url }}">
+            {{ post.title | escape }}
+          </a>
+        </h3>
+        {%- if site.show_excerpts -%}
+          {{ post.excerpt }}
+        {%- endif -%}
+      </li>
+      {%- endfor -%}
+    </ul>
+
+    <!-- <p class="feed-subscribe"><svg class="svg-icon orange"><use xlink:href="{{ '/assets/minima-social-icons.svg#rss' | relative_url }}"></use></svg><a href="{{ "/feed.xml" | relative_url }}">Subscribe</a></p>
+  -->
+        {%- endif -%}
+
 </div>
-
-{%- for s in n.sections -%}
-  {%- for i in s.items -%}{%- if i.featured -%}
-<a class="featured" href="{{ i.url }}">
-  <div class="kick">Latest essay</div>
-  <div class="ttl">{{ i.title }}</div>
-  {%- if i.excerpt != "" -%}<div class="ex">{{ i.excerpt }}</div>{%- endif -%}
-</a>
-  {%- endif -%}{%- endfor -%}
-{%- endfor -%}
-
-{%- assign colors = "--sec1,--sec2,--sec3,--sec4,--sec5" | split: "," -%}
-{%- for s in n.sections -%}
-<section class="section">
-  <h2><span class="dot" style="background:var({{ colors[forloop.index0] }})"></span>{{ s.name }}</h2>
-  {%- for i in s.items -%}{%- unless i.featured -%}
-  <a class="item" href="{{ i.url }}">
-    <div class="ttl">{{ i.title }}</div>
-    {%- if i.excerpt != "" -%}<div class="ex">{{ i.excerpt }}</div>{%- endif -%}
-    {%- if i.words > 0 -%}<div class="meta">{{ i.words }} words · {{ i.words | divided_by: 200 | plus: 1 }} min read</div>{%- endif -%}
-  </a>
-  {%- endunless -%}{%- endfor -%}
-</section>
-{%- endfor -%}

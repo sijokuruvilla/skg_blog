@@ -1,12 +1,11 @@
 ---
 layout: page
-title: Connect
 permalink: /connect
 ---
 
 # Mail works best
 
-> mail@sijokuruvilla.in
+> office@sijokuruvilla.in
 
 Email would be the best way to reach me  <br>
 Infrequent or unavailable on other DM platforms (SM, chats, twitter etc) <br>
@@ -16,9 +15,9 @@ Infrequent or unavailable on other DM platforms (SM, chats, twitter etc) <br>
 > Private list
 
 Join my private email list: [Contact book](https://www.sijokuruvilla.in/contact) <br>
-Find me on [Twitter](https://twitter.com/sijokuruvilla), [Instagram](https://www.instagram.com/sijokuruvilla/) & [Facebook](https://www.facebook.com/sijokuruvillageorge/). <br>
+Find me on [Twitter](https://twitter.com/sijokuruvilla), [Instragram](https://www.instagram.com/sijokuruvilla/) & [Facebook](https://www.facebook.com/sijokuruvillageorge/). <br>
 
-[Home](https://www.sijokuruvilla.in/) \| [Notes](https://notes.sijokuruvilla.in/) \| [Profile](https://www.sijokuruvilla.in/profile)
+[Home](https://www.sijokuruvilla.in/) \| [Notes](https://www.sijokuruvilla.in/notes) \| [Blog](http://notes.sijokuruvilla.in/)  \| [Profile](https://www.sijokuruvilla.in/profile)
 
 <!--
 # Note
