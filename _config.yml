@@ -20,7 +20,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   For capturing notes about me and my work. 
   Best way to reach me is email.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "www.sijokuruvilla.in" # the base hostname & protocol for your site, e.g. http://example.com
+url: "sijokuruvilla.in" # the base hostname & protocol for your site, e.g. http://example.com
 
 # Build settings
 markdown: kramdown
